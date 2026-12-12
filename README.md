@@ -6,6 +6,14 @@ Install it from **System settings â†’ App Store** and it shows up in **Library â
 The [mini-guide](https://github.com/DiamondBond/q2-fidget/raw/main/docs/guide/Buddy-Mini-Guide.pdf) (PDF)
 shows how to use it, and how to paint your own buddy step by step.
 
+## Screenshots
+
+<p align="center">
+  <img src="docs/guide/shots/normal.png" width="245" alt="Buddy resting on the Q2 display">
+  <img src="docs/guide/shots/pet.png" width="245" alt="Buddy reacting to being petted">
+  <img src="docs/guide/shots/menu.png" width="245" alt="Buddy settings menu">
+</p>
+
 | To | Do this |
 | --- | --- |
 | Make it giggle | Tap its tummy |
